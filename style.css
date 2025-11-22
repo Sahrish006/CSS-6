@@ -1,0 +1,35 @@
+* {
+  background-color: rgb(248, 223, 187);
+  font-family: sans-serif;
+}
+/*heading-content styling*/
+h1 {
+  color: orange;
+  text-align: center;
+  padding-bottom: 25px;
+}
+/*paragraph-content styling*/
+.first {
+  text-align: center;
+  color: rgb(151, 2, 151);
+}
+.second {
+  color: green;
+  text-align: center;
+}
+/*table styling*/
+table {
+  margin: auto;
+  width: 900px;
+  border-collapse: collapse;
+}
+th {
+  padding: 10px;
+  border: 1px solid rgb(1, 113, 1);
+  background-color: limegreen;
+}
+td {
+  padding: 10px;
+  border: 1px solid rgb(6, 198, 6);
+  text-align: center;
+}
